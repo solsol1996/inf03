@@ -1,0 +1,55 @@
+* {
+    text-align: center;
+    font-family: Georgia;
+}
+
+header, footer {
+    background-color: tomato;
+    color: mistyrose;
+    padding: 10px;
+}
+
+nav {
+    width: 20%;
+}
+
+nav > article {
+    background-color: #ffaea5;
+    color: mintcream;
+    padding: 10px;
+    
+}
+
+#sekcja2, #sekcja3 {
+    background-color: mintcream;
+    width: 80%;
+    height: 510px;
+    overflow: auto;
+}
+
+#cja2, #cja3 {
+    display: none;
+}
+
+table {
+    margin: auto;
+    width: 60%;
+    border: 1px dashed indigo;
+}
+
+select,button {
+    margin: 20px;
+}
+
+dt {
+    font-weight: bold;
+    font-style: italic;
+}
+
+dt:hover {
+    font-size: 100%;
+}
+
+footer {
+    clear: both;
+}
